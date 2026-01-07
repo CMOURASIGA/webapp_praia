@@ -1,0 +1,7 @@
+{
+  "name": "Pedidos na Praia",
+  "description": "Webapp responsivo para pedidos em barracas de praia via QR Code, integrado com Google Sheets via Apps Script.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
